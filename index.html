@@ -9,15 +9,30 @@
     body {
       margin: 0;
       height: 100vh;
+      height: 100dvh;
       display: grid;
       place-items: center;
-      background-color: #FDFAFC;
+      background-color: #F8F3EC;
+      background-image: url(images/cloth-wide-1600.webp);
+      background-size: cover;
+      background-position: center;
     }
     /* The mark: one flower pressed into petal pink wax. The shadow is drawn here, not in the image. */
     .seal { width: 260px; height: auto;
-      filter: drop-shadow(0 1px 1px rgba(96,52,70,.22)) drop-shadow(0 10px 16px rgba(96,52,70,.16)); }
+      position: relative;
+      filter: drop-shadow(0.5px 1px 0.5px rgba(96,52,70,.38)) drop-shadow(2px 4px 4px rgba(96,52,70,.24)) drop-shadow(4px 8px 12px rgba(96,52,70,.10)); }
     @media (max-width: 479px) {
       .seal { width: 42vw; }
+    }
+    /* Same cloth, sized for the screen: wide, wide and sharp, tall, tall and sharp. */
+    @media (min-width: 1601px), (min-width: 900px) and (min-resolution: 1.5dppx) {
+      body { background-image: url(images/cloth-wide-2880.webp); }
+    }
+    @media (max-aspect-ratio: 1/1) {
+      body { background-image: url(images/cloth-tall-900.webp); }
+    }
+    @media (max-aspect-ratio: 1/1) and (min-width: 480px), (max-aspect-ratio: 1/1) and (min-resolution: 2.5dppx) {
+      body { background-image: url(images/cloth-tall-1520.webp); }
     }
   </style>
 </head>
