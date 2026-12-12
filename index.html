@@ -13,30 +13,15 @@
       place-items: center;
       background-color: #FDFAFC;
     }
-    /* The mark is one drawing in three layers (f3 back, f1 front).
-       Phone: only the left flower, centred, 25vw wide. Desktop: the other two
-       bloom out of their own centres, one after the other. */
-    .mark { position: relative; width: 247px; aspect-ratio: 247 / 254;
-      transition: width .7s cubic-bezier(.2,.8,.2,1), transform .7s cubic-bezier(.2,.8,.2,1); }
-    .mark img { position: absolute; inset: 0; width: 100%; height: 100%;
-      transition: opacity .5s ease, transform .8s cubic-bezier(.2,.9,.25,1.15); }
-    .f2 { transform-origin: 55.54% 26.64%; transition-delay: .18s, .18s; }
-    .f3 { transform-origin: 67.43% 68.64%; transition-delay: .34s, .34s; }
+    /* The mark: one flower pressed into petal pink wax. The shadow is drawn here, not in the image. */
+    .seal { width: 260px; height: auto;
+      filter: drop-shadow(0 1px 1px rgba(96,52,70,.22)) drop-shadow(0 10px 16px rgba(96,52,70,.16)); }
     @media (max-width: 479px) {
-      .mark { width: 48.24vw; transform: translate(24.15%, -1.81%); }
-      .f2, .f3 { opacity: 0; transform: scale(.15) rotate(-60deg);
-        transition-delay: 0s, 0s; transition-duration: .35s, .45s; transition-timing-function: ease-in; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .mark, .mark img { transition: none; }
+      .seal { width: 42vw; }
     }
   </style>
 </head>
 <body>
-<div class="mark" role="img" aria-label="Dokmai — three hand-drawn flowers, the mark of James McPherson’s design practice">
-  <img class="f3" src="images/dokmai-f3.svg" alt="">
-  <img class="f2" src="images/dokmai-f2.svg" alt="">
-  <img class="f1" src="images/dokmai-f1.svg" alt="">
-</div>
+<img class="seal" src="images/dokmai-seal.webp" width="260" height="260" alt="Dokmai — a flower pressed into pink wax, the mark of James McPherson’s design practice">
 </body>
 </html>
